@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="icon" href="ChatGPT_Image_Nov_25__2025__11_05_11_AM-removebg-preview.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Poppins',sans-serif; min-height:100vh; color:white;
+      background: url('picture.jfif') center/cover;
+      position:relative;
+    }
+    body::before{ content:''; position:absolute; inset:0; background:inherit; filter:blur(10px); z-index:-1; }
+    body::after { content:''; position:absolute; inset:0; background:rgba(0,0,0,0.55); z-index:-1; }
+    .container{
+      position:relative; text-align:center; padding:120px 20px;
+    }
+    h1{ font-size:3.8rem; margin-bottom:40px; animation:slideDown 1s ease-out; }
+    p{ font-size:1.35rem; line-height:1.9; max-width:900px; margin:25px auto; animation:fadeIn 1.5s ease-out; opacity:0; animation-fill-mode:forwards; }
+    p:nth-child(2){animation-delay:0.3s}
+    p:nth-child(3){animation-delay:0.6s}
+    p:nth-child(4){animation-delay:0.9s}
+    .back a{ color:#00eeff; font-size:1.3rem; text-decoration:none; }
+    @keyframes slideDown{0%{opacity:0;transform:translateY(-40px)}100%{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>About Us</h1>
+    <p><strong>St. Mary's College of Engineering</strong> – A center of excellence since 2005.</p>
+    <p>Our <strong>Result Management System (RMS)</strong> is a modern, secure platform that allows instant result publication, grade entry, and student performance tracking.</p>
+    <p>Designed with love for students, teachers, and administrators – making academic management simple, fast, and transparent.</p>
+    <p class="back" style="margin-top:60px;"><a href="index.php">Back to Home</a></p>
+  </div>
+</body>
+</html>

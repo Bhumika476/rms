@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="icon" href="ChatGPT_Image_Nov_25__2025__11_05_11_AM-removebg-preview.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Poppins',sans-serif; min-height:100vh; color:white;
+      background: url('picture.jfif') center/cover;
+      position:relative;
+    }
+    body::before{ content:''; position:absolute; inset:0; background:inherit; filter:blur(10px); z-index:-1; }
+    body::after { content:''; position:absolute; inset:0; background:rgba(0,0,0,0.55); z-index:-1; }
+    .container{ position:relative; text-align:center; padding:120px 20px; }
+    h1{ font-size:3.8rem; margin-bottom:70px; animation:slideDown 1s; }
+    .info p{ font-size:1.5rem; margin:30px 0; animation:fadeIn 1s forwards; opacity:0; }
+    .info p:nth-child(2){animation-delay:0.3s}
+    .info p:nth-child(3){animation-delay:0.6s}
+    .info p:nth-child(4){animation-delay:0.9s}
+    strong{ color:#00eeff; }
+    .back a{ color:#00eeff; font-size:1.3rem; text-decoration:none; }
+    @keyframes slideDown{0%{opacity:0;transform:translateY(-40px)}100%{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Contact Us</h1>
+    <div class="info">
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> info@stmaryscollege.edu.in</p>
+      <p><strong>Address:</strong><br>St. Mary's College of Engineering<br>NH-44, Hyderabad Road, Nalgonda<br>Telangana - 508254, India</p>
+    </div>
+    <p class="back" style="margin-top:80px;"><a href="index.php">Back to Home</a></p>
+  </div>
+</body>
+</html>
